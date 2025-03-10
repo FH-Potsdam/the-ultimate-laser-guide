@@ -137,11 +137,24 @@ Filter sind Sondermüll. Sondermüll muss von Fachbereichen auf eigene Kosten en
 Zur Reinigung der Spiegel (siehe +@fig:spiegel) darf nur Isopropanol und Q-Tip verwendet werden. Dies sollte mindestens einmal im Monat durchgeführt werden, um eine konstante Leistung des Lasers zu garantieren.
 
 Die Spiegel müssen auch nachjustiert werden. Um zu überprüfen, dass die Spiegel den Laserstrahl alle richtig abspiegeln kann man das wie folgt testen.
-Die Laserspiegel mit Tape kleben anschließend nach der `Zustimmungstaste` `Pulse` drücken (Achtung! Power darf nicht zu stark sein, sonst brennt das Tape ab!) Diesen Prozess wiederholt man bei allen 4 Seiten vom Gitter und kontrolliert so, ob der Laserpunkt auf allen 4 Seiten an der gleichen Stelle abgespiegelt werden. Sollte das nicht der Fall sein, müssen die Spiegel nachjustiert werden.
+Die Laserspiegel mit Tape kleben anschließend nach der `Zustimmungstaste` `Pulse` drücken (Achtung! Power darf nicht zu stark sein, sonst brennt das Tape ab! Die Power mit "Min Power" und "Max Poswer" am Laser eingestellt werden) Diesen Prozess wiederholt man bei allen 4 Seiten vom Gitter und kontrolliert so, ob der Laserpunkt auf allen 4 Seiten an der gleichen Stelle abgespiegelt werden. Sollte das nicht der Fall sein, müssen die Spiegel nachjustiert werden.
 
-### Reinigung der Sichtscheiben
+### Nachjustieren der Spiegel
 
-Zur Reinigung der Sichtscheiben darf kein alkoholhaltiges Mittel benutzen werden. Normale Lappen oder Papiertücher zerkratzen die Scheibe schnell und stark. Die Scheibe ist aus PolyCarbonat und kann somit auch nicht so leicht wieder aufpoliert werden wie zum Beispiel Acrylglas. Daher sollten zur Reiniung nur mit Wasser befeuchtete Microfasertücher genutzt werden.
+Die Spiegel haben kleine Regler, mit denen die Achsen feinjustiert werden können. Bitte langsam herantasten und jeweils nur einen Regler auf einmal verstellen. (How to Video: https://www.youtube.com/watch?v=GyOKzy-riLE&t=0s)
+
+### Reinigung der Sichtscheibe
+Um an die Sichtscheibe (Laserlinse) zu gelangen, muss der Laserkopf zunächst ausgebaut werden. Dies darf ausschließlich vom zuständigen Personal durchgeführt werden. Dazu müssen der Distanztaster (blauer Stift), die Druckluftzufuhr (Schlauch) und der Sensor (roter Punkt) abgeschraubt werden. Anschließend kann der Laserkopf entfernt und die Linse vorsichtig herausgeschraubt werden.  
+
+Zur Reinigung der Sichtscheibe dürfen keine alkoholhaltigen Mittel verwendet werden. Normale Lappen oder Papiertücher verursachen schnell starke Kratzer. Da die Scheibe aus Polycarbonat besteht, kann sie im Gegensatz zu Acrylglas nicht einfach wieder aufpoliert werden. Daher sollten zur Reinigung ausschließlich mit Wasser befeuchtete Mikrofasertücher verwendet werden.  
+
+Nach der Reinigung muss die Linse wieder korrekt eingesetzt werden. Dabei ist darauf zu achten, dass die Wölbung der Linse in Richtung des Materials zeigt, um den Laserstrahl zu bündeln. Eine falsch eingesetzte Linse führt zu unsauberen Ergebnissen. Sollte die Linse beschädigt, verkratzt oder gebrochen sein, kann kostengünstig eine neue Sichtscheibe bestellt und ausgetauscht werden.
+
+### Reinigung des Distanztasters
+
+Vor jedem Gebrauch muss überprüft werden, ob sich der Taster frei bewegen lässt. Nach jedem Einsatz sollte er mit einem Papiertuch von Ruß befreit werden.
+
+In regelmäßigen Abständen muss der Taster von den zuständigen Personen ausgebaut und in Isopropanol eingeweicht sowie gründlich gereinigt werden. Falls der Taster bereits stark mit Ruß verklebt ist, kann er vorsichtig mit feinem Schleifpapier angeraut werden, um die Rußablagerungen zu entfernen.
 
 ### Reinigung der Gewindestangen
 Die Gewindestangen müssen ab und zu nachgefettet oder mit einem Tuch abwischen werden.
@@ -153,21 +166,21 @@ Diese sorgen dafür, dass sich das Gitter reibungslos nach oben und unten Fahren
 
 Der Arbeitsraum und auch die unteren Bereiche der Anlage müssen regelmäßig gereinigt werden. Für eine oberflächliche Reinigung kann das "Festo CTM 48 E Saugmobil" der Modellbauwerkstatt genutzt werden, um die Anlage auszusaugen (siehe +@fig:saugmobil). Es sollte jedoch auch regelmäßig mit einem Lappen eine tiefer gehende Reinigung vorgenommen werden. Auch unterhalb des Gitters und der Lamellen sowie im unteren Raum des Lasers.[^dreikant]
 
-### Reinigung des Distanztasters
-
-Vor jedem Gebrach muss überprüft werden, ob der Taster sich bewegen lässt. Nach jedem Gebrauch sollte der Taster mit einem Papiertuch von Ruß befreit werden.  
-
 ### Reinigung des Gitters
 
-Das Gitter, dass im Arbeitsraum der Anlage liegt, sollte regelmäßig gereinigt werden. Wenn es zu sehr verschmutzt ist, werden Rußreste, die auf dem Gitter sind, durch den Laser nochmals entzündet. Diese schmauchen auf die Unterseite des Materials und hinterlassen unschöne Spuren. Daher ist es auch Sinne der Studierenden die Reinigung regelmäßig durchzuführen, um bestmögliche Ergebnisse zu erzielen.  
+Das Gitter im Arbeitsraum der Anlage sollte regelmäßig gereinigt werden. Bei starker Verschmutzung können Rußreste auf dem Gitter durch den Laser erneut entzündet werden. Dies führt zu Schmauchspuren auf der Unterseite des Materials und kann die Ergebnisse beeinträchtigen.  
 
-Um das Gitter zu reinigen sollte, die Wanne der Siebdruckwerkstatt und deren Kärcher genutzt werden.[^sdw]  
+Daher liegt es im Interesse der Studierenden, die Reinigung regelmäßig durchzuführen, um bestmögliche Ergebnisse zu erzielen.  
+
+**Achtung:** Das Gitter ist schwer und sollte mit einer zweiten Person aus dem Laser gehoben werden, um Schnittreste in der Wanne zu entfernen. Vor dem Herausnehmen muss der Laserkopf an den Rand gefahren werden, um eine Kollision mit dem Gitter zu vermeiden.
+
+Um das Gitter gründliche zu reinigen, sollte die Wanne der Siebdruckwerkstatt und deren Kärcher genutzt werden.[^sdw]  
 
 ### Entsorgung der Schnittreste
 
 ![Der Mülltonne für Schnittreste](https://github.com/FH-Potsdam/the-ultimate-laser-guide/assets/150827483/08c6cc90-e250-4fec-8bcd-c199e07537ba){#fig:schnitt-reste}  
 
-Für Schnittreste existiert ein eigener Abfallbehälter (siehe +@fig:schnitt-reste). Dieser muss selbständig und regelmäßig entleert werden.  
+Für Schnittreste existiert ein eigener Abfallbehälter (siehe +@fig:schnitt-reste). Dieser wird regelmäßig entleert.  
 
 
 ## Inbetriebnahme
@@ -277,11 +290,13 @@ Um die Maschine für den Laser Job bereits zu haben, kann nun der Laserkopf mit 
 
 ## Laser Job  
 
-Die einfachste Methode einen Job zu starten ist, über die USB Verbindung aus der RDWorks Software heraus mit der Start Taste. Es existiert auch die Möglichkeit Job Dateien aus RDWorks heraus auf ein USB Stick zu speichern und diesen direkt in die Maschine zu stecken. Dafür muss der Stick FAT formatiert sein und die Dateien müssen auf der untersten Ebene des Dateisystems liegen. Unterordner werden nicht erkannt. Im weiteren Verlauf dieses Handbuches wird diese Möglichkeit nicht berücksichtigt. Ebenfalls werden hier nur die minimalen Schritte beschrieben um einen Job mit RDWorks einzurichten und      auszuführen. Ein komplette Übersicht würde den Rahmen diese Dokuments sprengen. Hierfür existiert ein Benutzerhandbuch, das vom Hersteller der Software zusammen mit dieser ausgeliefert wird.  
+Die einfachste Methode einen Job zu starten ist, über die USB Verbindung aus der RDWorks Software heraus mit der Start Taste.
+
+(Es gibt auch die Möglichkeit Job Dateien aus RDWorks heraus auf ein USB Stick zu speichern und diesen direkt in die Maschine zu stecken. Dafür muss der Stick FAT formatiert sein und die Dateien müssen auf der untersten Ebene des Dateisystems liegen. Unterordner werden nicht erkannt. Im weiteren Verlauf dieses Handbuches wird diese Möglichkeit nicht berücksichtigt. Ebenfalls werden hier nur die minimalen Schritte beschrieben um einen Job mit RDWorks einzurichten und auszuführen. Ein komplette Übersicht würde den Rahmen diese Dokuments sprengen. Hierfür existiert ein Benutzerhandbuch, das vom Hersteller der Software zusammen mit dieser ausgeliefert wird.)
 
 ### Positionierung  
 
-Der [Origin](#null-null-origin) des Laserkopfes korrespondiert mit der linken oberen Ecke der Daten in der Software (siehe +@fig:rdsoftware). Dies sollte nicht verändert werden, da die Leistung des Lasers von Links oben nach rechts unten abnimmt.[^schnittleistung] Wenn die Daten die mögliche zu fahrende Fläche überschreitet, wird dies im Menü angezeigt. Es ist möglich den Job dennoch durchführen zu lassen. Alles was über die Arbeitsfläche hinaus geht wird nicht gelasert.  
+Der [Origin](#null-null-origin) des Laserkopfes korrespondiert mit der linken oberen Ecke der Daten in der Software (siehe +@fig:rdsoftware). Dies sollte nicht verändert werden, da die Leistung des Lasers von Links oben nach rechts unten abnimmt.[^schnittleistung] Wenn die Daten die mögliche zu fahrende Fläche überschreitet, wird dies im Menü angezeigt. Es ist möglich den Job dennoch durchführen zu lassen. 
 
 ### Die Parameter Verstehen
 
