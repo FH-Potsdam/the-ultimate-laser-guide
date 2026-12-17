@@ -608,6 +608,7 @@ Das FabLab München hat in seinem Wiki eine [umfassende Liste][fablabmuenchen] v
 > *   ABS (acrylonitrile butadiene styrene) - stinkt gewaltig und erzeugt giftige Gase
 > *   halogenierten Monomeren bestehende Kunststoffe wie , Vinyl, Polydibromstyrol,  (Teflon)
 > *   Bakelit - Bitte nicht lasern - [siehe Link](http://www.baubegriffe.com/Bausachverstandiger_Holzmann-Bauberatung/Blog/Eintrage/2011/10/11_122_Schadstoffe_die_unser_Leben_beeinflussen.html) 
+> *   Unlackierte Metalle, Spiegel oder andere stark reflektierende Materialien
 > 
 > Funktioniert nicht gut, besser nicht verwenden:
 > 
